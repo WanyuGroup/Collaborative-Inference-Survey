@@ -43,3 +43,22 @@ Here we have collected papers with the theme of "Collaborative Inference with LL
 | GSD | Graph-Structured Speculative Decoding (ACL-Findings, 2024) [[Paper](https://aclanthology.org/2024.findings-acl.677/)]|
 
 
+
+### Token-Level-Routing-based Methods
+
+| Method | Paper |
+| - | - |
+| Co-LLM | Learning to Decode Collaboratively with Multiple Language Models (ACL, 2024) [[Paper](https://arxiv.org/pdf/2403.03870)] [[Code](https://github.com/clinicalml/co-llm)] |
+| R2R | R2R: Efficiently Navigating Divergent Reasoning Paths with Small-Large Model Token Routing (NeurIPS, 2025) [[Paper](https://openreview.net/pdf?id=DpeJYRFRQY)] [[Code](https://github.com/thu-nics/R2R)] |
+| CDS | Collaborative decoding of critical tokens for boosting factuality of large language models [[Paper](https://arxiv.org/pdf/2402.17982)] |
+| CITER | CITER: Collaborative Inference for Efficient Large Language Model Decoding with Token-Level Routing (COLM, 2025) [[Paper](https://openreview.net/pdf?id=nqX9UYW9Af)] [Code](https://github.com/aiming-lab/CITER)] |
+| - | Token Level Routing Inference System for Edge Devices (ACL, 2025) [[Paper](https://aclanthology.org/2025.acl-demo.16.pdf)] [[Code](https://github.com/Jianshu-She/Token-Routing)] |
+
+
+
+
+
+
+
+
+
