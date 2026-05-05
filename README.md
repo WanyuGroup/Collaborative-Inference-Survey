@@ -12,7 +12,7 @@ Here we have collected papers with the theme of "Collaborative Inference with LL
 | Tensoropera Router | Tensoropera Router: A Multi-Model Router for Efficient LLM Inference (EMNLP, 2024) |
 | Blending | Blending Is All You Need: Cheaper, Better Alternative to Trillion-Parameters LLM (arXiv, 2024) |
 | Gorilla | Gorilla: Large Language Model Connected with Massive APIs (NeurIPS, 2024) |
-| S-DAG | S-DAG: A Subject-Based Directed Acyclic Graph for Multi-Agent Heterogeneous Reasoning (arXiv, 2025) |
+| S-DAG | S-DAG: A Subject-Based Directed Acyclic Graph for Multi-Agent Heterogeneous Reasoning (AAAI, 2026) |
 |  | Harnessing the Power of Multiple Minds: Lessons Learned from LLM Routing (Insights from Negative Results in NLP, 2024) |
 | SelectLLM | SelectLLM: Query-Aware Efficient Selection Algorithm for Large Language Models (ACL-Findings, 2025) |
 | Tryage | Tryage: Real-Time, Intelligent Routing of User Prompts to Large Language Models (arXiv, 2023) |
